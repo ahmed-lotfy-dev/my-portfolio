@@ -121,7 +121,7 @@
     "published": true,
     "display_order": 5,
     "views": 5,
-    "apk_link": "https://github.com/ahmed-lotfy-dev/selfTracker/releases/download/v1.1.4/self-tracker-v1.1.4.apk",
+    "apk_link": "https://expo.dev/artifacts/eas/fMDiTy1u07KphG3PKCStMMF7JbW_YTYw2j1Wt2Ht_CM.apk",
     "screenshots_coming_soon": false
   },
   {
@@ -163,9 +163,9 @@
       "RTL"
     ],
     "published": true,
-    "display_order": 7,
+    "display_order": 6,
     "views": 0,
-    "apk_link": "",
+    "apk_link": "https://expo.dev/accounts/ahmed-lotfy/projects/egx-app/builds/fa1ebbb2-6a4d-4a60-ad77-0b79c74b536b",
     "screenshots_coming_soon": true
   },
   {
@@ -194,7 +194,7 @@
       "Cloudflare R2"
     ],
     "published": true,
-    "display_order": 8,
+    "display_order": 7,
     "views": 0
   },
   {
@@ -216,7 +216,7 @@
       "Tailwind CSS"
     ],
     "published": true,
-    "display_order": 9,
+    "display_order": 8,
     "views": 8
   },
   {
@@ -239,7 +239,7 @@
       "Redis"
     ],
     "published": true,
-    "display_order": 10,
+    "display_order": 9,
     "views": 2
   },
   {
@@ -261,7 +261,7 @@
       "Financial"
     ],
     "published": false,
-    "display_order": 11,
+    "display_order": 10,
     "views": 10
   },
   {
@@ -282,7 +282,7 @@
       "Frontend"
     ],
     "published": false,
-    "display_order": 12,
+    "display_order": 11,
     "views": 3
   }
 ]
