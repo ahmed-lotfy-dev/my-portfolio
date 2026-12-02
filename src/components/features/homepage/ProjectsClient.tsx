@@ -70,7 +70,11 @@ export default function ProjectsClient({ projects, locale, t }: Props) {
                 unoptimized={proj.cover_image?.toLowerCase().endsWith(".gif") ? true : undefined}
                 className={cn(
                   "transition-transform duration-700 ease-brand group-hover:scale-[1.03]",
-                  showApk ? "object-contain p-6" : "object-cover"
+                  proj.cover_image?.toLowerCase().endsWith(".gif")
+                    ? "object-contain p-4 md:p-6 max-h-[45vh] md:max-h-[55vh]"
+                    : showApk
+                    ? "object-contain p-6"
+                    : "object-cover"
                 )}
                 sizes={featured ? "(max-width: 768px) 100vw, 50vw" : "(max-width: 768px) 100vw, 50vw"}
                 loading={index < 2 ? "eager" : "lazy"}
