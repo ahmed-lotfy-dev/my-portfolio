@@ -11,6 +11,7 @@ import StructuredData from "@/src/components/seo/StructuredData";
 import { BreadcrumbSchema } from "@/src/components/seo/BreadcrumbSchema";
 import { ImageCarousel } from "@/src/components/ui/ImageCarousel";
 import { BackButton } from "@/src/components/ui/BackButton";
+import { shouldShowApk } from "@/src/lib/utils/projectUtils";
 
 type CaseStudyData = {
   problem: { en: string; ar: string };
@@ -156,7 +157,11 @@ export default async function ProjectDetailsPage({ params }: { params: Promise<{
             <img
               src={project.cover_image}
               alt={title}
-              className="w-full h-auto object-cover"
+              className={`w-full ${
+                shouldShowApk(project.categories)
+                  ? "h-[60vh] max-h-[500px] object-contain p-6 bg-card"
+                  : "h-auto object-cover"
+              }`}
             />
           </div>
         </figure>
