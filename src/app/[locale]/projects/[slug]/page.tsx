@@ -160,8 +160,8 @@ export default async function ProjectDetailsPage({ params }: { params: Promise<{
               className={`w-full ${
                 shouldShowApk(project.categories)
                   ? project.cover_image?.toLowerCase().endsWith(".gif")
-                    ? "h-[45vh] max-h-[400px] object-contain p-4 bg-card"
-                    : "h-[55vh] max-h-[450px] object-contain p-6 bg-card"
+                    ? "h-[35vh] max-h-[320px] object-contain p-4 bg-card"
+                    : "h-[50vh] max-h-[400px] object-contain p-6 bg-card"
                   : "h-auto object-cover"
               }`}
             />
