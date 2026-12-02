@@ -22,7 +22,7 @@ export const siteConfig = {
   loginPath: "/en/login",
   projectsPath: "/en/projects",
   contactPath: "/en#contact",
-  resumePath: "/Ahmed-Lotfy-Cv.pdf",
+  resumePath: "/Ahmed-Lotfy-CV.pdf",
 } as const
 
 export function absoluteUrl(path: string) {

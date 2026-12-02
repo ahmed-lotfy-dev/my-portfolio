@@ -84,8 +84,8 @@ export default function Hero() {
               className="mt-10 flex flex-col items-start gap-5 sm:flex-row sm:items-center"
             >
               <Link
-                href="/Ahmed-Lotfy-Cv.pdf"
-                download
+                href="/Ahmed-Lotfy-CV.pdf"
+                download="Ahmed-Lotfy-CV.pdf"
                 className="group inline-flex items-center gap-2 rounded-lg bg-primary px-3 py-2 text-base font-semibold text-primary-foreground transition-all duration-300 ease-brand hover:bg-primary-light active:translate-y-px"
               >
                 <DownloadSimple size={18} weight="bold" />

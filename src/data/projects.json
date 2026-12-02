@@ -89,23 +89,83 @@
     "title_en": "SelfTracker",
     "title_ar": "SelfTracker",
     "slug": "self-tracker",
-    "desc_en": "A minimalist, high-performance mobile app for tracking personal growth metrics (weight, workouts, tasks) built with React Native and Hono.",
-    "desc_ar": "تطبيق جوال بسيط وعالي الأداء لتتبع مقاييس النمو الشخصي (الوزن، التمارين، المهام) تم بناؤه باستخدام React Native و Hono.",
+    "desc_en": "The Ultimate Local-First Personal Tracking Ecosystem. Seamlessly monitor workouts, nutrition, habits, and finances across Mobile, Desktop, and Web with zero-latency synchronization. Built with Expo 58, React 19, NativeWind, PowerSync/ElectricSQL for real-time sync, Groq AI Vision (Llama 3.2) for food recognition, and a self-hosted Bun/Hono/Drizzle backend with Better Auth.",
+    "desc_ar": "النظام البيئي الشامل للتتبع الشخصي بنهج Local-First. راقب التمارين، التغذية، العادات، والمالية عبر الجوال، سطح المكتب، والويب مع مزامنة فورية بلا زمن استجابة. مبني بـ Expo 58، React 19، NativeWind، PowerSync/ElectricSQL للمزامنة الفورية، Groq AI Vision (Llama 3.2) للتعرف على الطعام، وباكيند ذاتي الاستضافة بـ Bun/Hono/Drizzle مع Better Auth.",
     "repo_link": "https://github.com/ahmed-lotfy-dev/selfTracker",
-    "live_link": "https://drive.google.com/file/d/1r1qLiMZwX0oDeq7lQaouEdSs3vUhC8Fg/view?usp=drive_link",
+    "live_link": "/self-tracker-app.apk",
     "cover_image": "/images-downloaded/projects/ezgif.com-animated-gif-maker(1).gif",
     "categories": [
       "React Native",
-      "Expo",
+      "Expo 58",
+      "React 19",
       "TypeScript",
-      "Hono",
+      "NativeWind",
+      "Tailwind CSS 4",
+      "PowerSync",
+      "ElectricSQL",
+      "SQLite",
       "Bun",
+      "Hono",
       "Drizzle ORM",
-      "Mobile"
+      "Better Auth",
+      "Groq AI Vision",
+      "Llama 3.2 Vision",
+      "Tauri v2",
+      "Rust",
+      "Desktop",
+      "Mobile",
+      "Web",
+      "Local-First",
+      "Real-time Sync"
     ],
     "published": true,
     "display_order": 5,
     "views": 5,
+    "apk_link": "https://github.com/ahmed-lotfy-dev/selfTracker/releases/download/v1.1.4/self-tracker-v1.1.4.apk",
+    "screenshots_coming_soon": false
+  },
+  {
+    "id": "b8f7e2c1-4a9d-4e3b-8f1a-2c5d6e7f8a9b",
+    "title_en": "EGX App — Egyptian Exchange Market Intelligence",
+    "title_ar": "تطبيق EGX — ذكاء سوق البورصة المصرية",
+    "slug": "egx-app",
+    "desc_en": "Arabic-first mobile app for the Egyptian Exchange (EGX) providing market overview, 296 instrument directory with Arabic names/sectors, stock detail with charts (Victory Native XL), technical indicators (SMA, EMA, MACD, RSI), fundamentals (P/E, ROE, debt/equity, margins), bilingual news from Arab Finance RSS, personal watchlist, manual positions with unrealized P&L, deterministic warning engine (5 technical + 4 financial rules), price alerts, and a grounded AI research assistant (NVIDIA NIM + Gemini fallback) that cites sources with as-of dates. Server-first architecture: ingestion worker polls TradingView, Yahoo Finance, and RSS into PostgreSQL; Bun+Hono API reads from DB; Expo 58 mobile app consumes typed API via openapi-fetch. Dark-first charcoal/gold design, full RTL, i18next Arabic/English.",
+    "desc_ar": "تطبيق جوال باللغة العربية أولاً للبورصة المصرية (EGX) يوفر نظرة عامة على السوق، دليل 296 أداة بأسماء عربية وقطاعات، تفصيل السهم مع رسوم بيانية (Victory Native XL)، مؤشرات تقنية (SMA، EMA، MACD، RSI)، أساسيات (P/E، ROE، الدين للحقوق، الهوامش)، أخبار ثنائية اللغة من RSS آراب فاينانس، قائمة متابعة شخصية، مراكز يدوية مع ربح/خسارة غير محقق، محرك تنبيهات حتمي (5 قواعد تقنية + 4 مالية)، تنبيهات سعرية، ومساعد بحث ذكي مدعوم بالبيانات (NVIDIA NIM مع fallback لـ Gemini) يستشهد بالمصادر مع تواريخ البيانات. معمارية Server-first: عامل استجلاب يستعلم TradingView، Yahoo Finance، وRSS إلى PostgreSQL؛ API بـ Bun+Hono يقرأ من قاعدة البيانات؛ تطبيق Expo 58 يستهلك API مكتوب الأنواع عبر openapi-fetch. تصميم داكن بالفحم والذهب، RTL كامل، i18next عربي/إنجليزي.",
+    "repo_link": "https://github.com/ahmed-lotfy-dev/egx-app",
+    "live_link": "/egx-app.apk",
+    "cover_image": "/images-downloaded/projects/egx-app/egx-app-cover.webp",
+    "categories": [
+      "React Native",
+      "Expo 58",
+      "React 19",
+      "TypeScript",
+      "NativeWind",
+      "Tailwind CSS 4",
+      "Bun",
+      "Hono",
+      "Drizzle ORM",
+      "PostgreSQL 18",
+      "Better Auth",
+      "TradingView API",
+      "Yahoo Finance",
+      "Arab Finance RSS",
+      "NVIDIA NIM",
+      "Groq AI",
+      "Victory Native XL",
+      "TanStack Query",
+      "Zustand",
+      "i18next",
+      "pg-boss",
+      "OpenAPI",
+      "Mobile",
+      "FinTech",
+      "Arabic-First",
+      "RTL"
+    ],
+    "published": true,
+    "display_order": 7,
+    "views": 0,
+    "apk_link": "",
     "screenshots_coming_soon": true
   },
   {
@@ -134,7 +194,7 @@
       "Cloudflare R2"
     ],
     "published": true,
-    "display_order": 6,
+    "display_order": 8,
     "views": 0
   },
   {
@@ -156,7 +216,7 @@
       "Tailwind CSS"
     ],
     "published": true,
-    "display_order": 7,
+    "display_order": 9,
     "views": 8
   },
   {
@@ -179,7 +239,7 @@
       "Redis"
     ],
     "published": true,
-    "display_order": 8,
+    "display_order": 10,
     "views": 2
   },
   {
@@ -201,7 +261,7 @@
       "Financial"
     ],
     "published": false,
-    "display_order": 9,
+    "display_order": 11,
     "views": 10
   },
   {
@@ -222,7 +282,7 @@
       "Frontend"
     ],
     "published": false,
-    "display_order": 10,
+    "display_order": 12,
     "views": 3
   }
 ]
