@@ -159,7 +159,9 @@ export default async function ProjectDetailsPage({ params }: { params: Promise<{
               alt={title}
               className={`w-full ${
                 shouldShowApk(project.categories)
-                  ? "h-[60vh] max-h-[500px] object-contain p-6 bg-card"
+                  ? project.cover_image?.toLowerCase().endsWith(".gif")
+                    ? "h-[45vh] max-h-[400px] object-contain p-4 bg-card"
+                    : "h-[55vh] max-h-[450px] object-contain p-6 bg-card"
                   : "h-auto object-cover"
               }`}
             />
