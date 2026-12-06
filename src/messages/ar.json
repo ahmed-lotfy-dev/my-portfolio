@@ -505,23 +505,23 @@
   "metadata": {
     "home": {
       "title": "أحمد لطفي — مطوّر Full-Stack (React وNext.js وNode.js)",
-      "description": "معرض أعمال أحمد لطفي، مطوّر Full-Stack بخبرة تتجاوز سنتين في بناء تطبيقات ويب وموبايل إنتاجية باستخدام React وNext.js وNode.js وTypeScript. متاح لوظائف بدوام كامل عن بُعد."
+      "description": "مطوّر Full-Stack أبني تطبيقات ويب وموبايل إنتاجية بـ React و Next.js و TypeScript و Node.js. متاح للعمل عن بُعد."
     },
     "blogs": {
-      "title": "المدونة | أحمد لطفي",
-      "description": "اقرأ أفكاري عن السوفت وير، تقنيات الويب، وحاجات تانية كتير."
+      "title": "المدونة والمقالات | أحمد لطفي",
+      "description": "مقالات تقنية في تطوير الويب الكامل، وكلاء الذكاء الاصطناعي، DevOps، وهندسة البرمجيات."
     },
     "certificates": {
       "title": "الشهادات المهنية | أحمد لطفي",
       "description": "استكشف رحلة تعلمي من خلال الشهادات والكورسات في الـ Web Development و Software Engineering."
     },
     "about": {
-      "title": "عنّي | أحمد لطفي",
+      "title": "عنّي | مهندس برمجيات Full-Stack أحمد لطفي",
       "description": "تعرف على أحمد لطفي — مهندس برمجيات Full-Stack متخصص في Next.js و TypeScript وبناء تطبيقات ويب قابلة للتطوير."
     },
     "contact": {
-      "title": "تواصل | أحمد لطفي",
-      "description": "تواصل مع أحمد لطفي. أنا منفتح على مشاريع freelance وتعاونات وفرص استشارية."
+      "title": "تواصل | استعن بمطوّر Full-Stack أحمد لطفي",
+      "description": "متاح للمشاريع freelance والعقود والوظائف عن بُعد. لنبني شيئًا رائعًا معًا."
     }
   },
   "blog": {

@@ -31,6 +31,27 @@ function rehypeStripEventHandlers() {
     visit(tree);
   };
 }
+
+// Remove the first heading (h1) from content since we render it separately in the header
+function rehypeRemoveFirstHeading() {
+  return (tree: any) => {
+    let foundFirstHeading = false;
+    const visit = (node: any, index: number, parent: any) => {
+      if (node.type === "element" && /^h1$/i.test(node.tagName) && !foundFirstHeading) {
+        foundFirstHeading = true;
+        // Remove this node from parent's children
+        if (parent && parent.children) {
+          parent.children.splice(index, 1);
+        }
+        return;
+      }
+      if (node.children) {
+        node.children.forEach((child: any, i: number) => visit(child, i, node));
+      }
+    };
+    visit(tree, 0, { children: tree.children });
+  };
+}
 import StructuredData from "@/src/components/seo/StructuredData";
 import { BreadcrumbSchema } from "@/src/components/seo/BreadcrumbSchema";
 
@@ -109,6 +130,7 @@ async function getMarkdownProcessor() {
         behavior: "wrap",
         properties: { className: ["anchor"] },
       })
+      .use(rehypeRemoveFirstHeading)
       .use(rehypeStripEventHandlers)
       .use(rehypeStringify, { allowDangerousHtml: true });
   }
