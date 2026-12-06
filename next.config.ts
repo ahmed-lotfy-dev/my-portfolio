@@ -2,58 +2,23 @@ import { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
 import withPWAInit from "@ducanh2912/next-pwa";
 
-const cspDirectives = {
-  "default-src": ["'self'"],
-  "script-src": [
-    "'self'",
-    "'unsafe-eval'",
-    "'unsafe-inline'",
-    "*.googletagmanager.com",
-    "*.posthog.com",
-    "https://eu.i.posthog.com",
-    "https://static.cloudflareinsights.com",
-    "*.cloudflareinsights.com",
-    "blob:",
-  ],
-  "script-src-elem": [
-    "'self'",
-    "'unsafe-inline'",
-    "*.googletagmanager.com",
-    "*.posthog.com",
-    "https://eu.i.posthog.com",
-    "https://static.cloudflareinsights.com",
-    "*.cloudflareinsights.com",
-    "blob:",
-  ],
-  "style-src": ["'self'", "'unsafe-inline'"],
-  "img-src": ["'self'", "data:", "https:", "blob:"],
-  // default-src is 'self' only; without media-src, <video src="https://..."> is blocked.
-  "media-src": ["'self'", "https:", "blob:"],
-  "font-src": ["'self'", "data:"],
-  "connect-src": [
-    "'self'",
-    "*.posthog.com",
-    "https://us.i.posthog.com",
-    "https://us-assets.i.posthog.com",
-    "https://eu.i.posthog.com",
-    "https://eu-assets.i.posthog.com",
-    "https://static.cloudflareinsights.com",
-    "*.cloudflareinsights.com",
-  ],
-  // Project embeds are admin-controlled; allow HTTPS players (YouTube, Vimeo, Drive previews, etc.).
-  "frame-src": ["'self'", "https:"],
-  "object-src": ["'none'"],
-  "base-uri": ["'self'"],
-  "form-action": ["'self'"],
-  "frame-ancestors": ["'none'"],
-  "block-all-mixed-content": [],
-  "upgrade-insecure-requests": [],
-};
-
-const cspString = Object.entries(cspDirectives)
-  .map(([key, values]) => `${key} ${values.join(" ")};`)
-  .join(" ")
-  .replace(/\s+/g, " ");
+const cspString = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-eval' 'unsafe-inline' *.googletagmanager.com *.posthog.com https://eu.i.posthog.com https://static.cloudflareinsights.com *.cloudflareinsights.com blob:",
+  "script-src-elem 'self' 'unsafe-inline' *.googletagmanager.com *.posthog.com https://eu.i.posthog.com https://static.cloudflareinsights.com *.cloudflareinsights.com blob:",
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: https: blob:",
+  "media-src 'self' https: blob:",
+  "font-src 'self' data:",
+  "connect-src 'self' *.posthog.com https://us.i.posthog.com https://us-assets.i.posthog.com https://eu.i.posthog.com https://eu-assets.i.posthog.com https://static.cloudflareinsights.com *.cloudflareinsights.com",
+  "frame-src 'self' https:",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "frame-ancestors 'none'",
+  "block-all-mixed-content",
+  "upgrade-insecure-requests",
+].join("; ").replace(/\s+/g, " ");
 
 const securityHeaders = [
   { key: "X-Frame-Options", value: "SAMEORIGIN" },

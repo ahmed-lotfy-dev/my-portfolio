@@ -54,7 +54,38 @@ export async function proxy(request: NextRequest) {
 
   const isDev = process.env.NODE_ENV === "development";
 
-  const csp = [
+  // Crawler user agents that get permissive CSP
+  const CRAWLER_USER_AGENTS = [
+    "googlebot", "bingbot", "slurp", "duckduckbot", "baiduspider",
+    "yandexbot", "facebot", "twitterbot", "linkedinbot", "whatsapp",
+    "telegrambot", "applebot", "ahrefsbot", "semrushbot", "mj12bot",
+    "dotbot", "ahrefs", "semrush",
+  ];
+
+  function isCrawler(userAgent: string): boolean {
+    const ua = userAgent.toLowerCase();
+    return CRAWLER_USER_AGENTS.some((crawler) => ua.includes(crawler));
+  }
+
+  const userAgent = request.headers.get("user-agent") || "";
+  const isCrawlerRequest = isCrawler(userAgent);
+
+  const crawlerCsp = [
+    "default-src 'self' https: data: blob:",
+    "script-src 'self' 'unsafe-inline' 'unsafe-eval' https:",
+    "style-src 'self' 'unsafe-inline' https:",
+    "img-src 'self' data: https: blob:",
+    "font-src 'self' data: https:",
+    "connect-src 'self' https:",
+    "frame-src 'self' https:",
+    "media-src 'self' https: blob:",
+    "object-src 'none'",
+    "base-uri 'self'",
+    "form-action 'self'",
+    "frame-ancestors 'none'",
+  ].join("; ");
+
+  const standardCsp = [
     "default-src 'self'",
     "script-src 'self' 'unsafe-eval' 'unsafe-inline' *.googletagmanager.com *.posthog.com https://eu.i.posthog.com https://static.cloudflareinsights.com *.cloudflareinsights.com blob:",
     "script-src-elem 'self' 'unsafe-inline' *.googletagmanager.com *.posthog.com https://eu.i.posthog.com https://static.cloudflareinsights.com *.cloudflareinsights.com blob:",
@@ -67,6 +98,8 @@ export async function proxy(request: NextRequest) {
     "base-uri 'self'",
     !isDev ? "upgrade-insecure-requests" : "",
   ].filter(Boolean).join("; ");
+
+  const csp = isCrawlerRequest ? crawlerCsp : standardCsp;
 
   response.headers.set(
     "Strict-Transport-Security",
