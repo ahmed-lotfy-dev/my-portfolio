@@ -11,9 +11,9 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#000000",
     icons: [
       {
-        src: "/as-mark.svg",
-        sizes: "any",
-        type: "image/svg+xml",
+        src: "/al-mark.webp",
+        sizes: "512x512",
+        type: "image/webp",
       },
       {
         src: "/android-chrome-192x192.png",

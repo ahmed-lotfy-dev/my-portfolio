@@ -5,7 +5,7 @@ const width = 1200;
 const height = 630;
 const outputPath = "public/og-image.png";
 const portraitPath = "public/images/optimized/About-Image.webp";
-const logoPath = "public/as-mark.svg";
+const logoPath = "public/al-mark.webp";
 
 const svg = `
 <svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none" xmlns="http://www.w3.org/2000/svg">

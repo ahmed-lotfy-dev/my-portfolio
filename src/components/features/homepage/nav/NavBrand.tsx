@@ -14,11 +14,12 @@ export function NavBrand({ locale }: NavBrandProps) {
       <div className="relative">
         <div className="relative flex h-9 w-9 shrink-0 items-center justify-center transition-transform duration-500 ease-brand group-hover:scale-[1.03]">
           <Image
-            src="/as-mark.svg"
-            fill
+            src="/al-mark.webp"
+            width={36}
+            height={36}
             sizes="36px"
             alt="Ahmed Lotfy logo"
-            className="relative z-10 object-contain"
+            className="relative z-10 h-9 w-9 object-contain"
             priority
           />
         </div>
