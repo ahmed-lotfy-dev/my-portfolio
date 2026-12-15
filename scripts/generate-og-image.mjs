@@ -35,17 +35,18 @@ const svg = `
   <path d="M76 520 C260 448 398 546 586 468 C726 410 804 310 1008 340" stroke="#F5D06F" stroke-opacity="0.28" stroke-width="2"/>
   <path d="M80 548 C284 478 390 592 610 506 C764 446 834 360 1088 386" stroke="#2DD4BF" stroke-opacity="0.18" stroke-width="2"/>
   <rect x="64" y="64" width="1072" height="502" rx="34" stroke="#FFFFFF" stroke-opacity="0.12"/>
-  <text x="118" y="140" fill="#D6B35A" font-family="Sora, Inter, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="3">FULL-STACK SOFTWARE ENGINEER</text>
-  <text x="116" y="244" fill="#FFFFFF" font-family="Sora, Inter, Arial, sans-serif" font-size="82" font-weight="900">Ahmed Lotfy</text>
-  <text x="120" y="316" fill="#D1D5DB" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="600">Next.js, React, TypeScript, PostgreSQL</text>
-  <text x="120" y="370" fill="#A7F3D0" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">High-performance web apps with measurable business impact</text>
+  <text x="118" y="136" fill="#D6B35A" font-family="Sora, Inter, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="3">FULL-STACK SOFTWARE ENGINEER</text>
+  <text x="116" y="232" fill="#FFFFFF" font-family="Sora, Inter, Arial, sans-serif" font-size="78" font-weight="900">Ahmed Lotfy</text>
+  <text x="120" y="296" fill="#D1D5DB" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600">Next.js, React, TypeScript, PostgreSQL</text>
+  <text x="120" y="346" fill="#A7F3D0" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="700">High-performance web &amp; mobile apps</text>
+  <text x="120" y="382" fill="#A7F3D0" font-family="Inter, Arial, sans-serif" font-size="27" font-weight="700">with measurable business impact</text>
   <g>
-    <rect x="120" y="432" width="136" height="48" rx="24" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.12"/>
-    <text x="156" y="464" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">Next.js</text>
-    <rect x="272" y="432" width="118" height="48" rx="24" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.12"/>
-    <text x="300" y="464" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">React 19</text>
-    <rect x="406" y="432" width="150" height="48" rx="24" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.12"/>
-    <text x="434" y="464" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">Cloud Native</text>
+    <rect x="120" y="424" width="132" height="48" rx="24" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="186" y="455" text-anchor="middle" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="800">Next.js</text>
+    <rect x="268" y="424" width="142" height="48" rx="24" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="339" y="455" text-anchor="middle" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="800">React 19</text>
+    <rect x="426" y="424" width="184" height="48" rx="24" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="518" y="455" text-anchor="middle" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="800">React Native</text>
   </g>
   <text x="120" y="526" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">alotfy.site</text>
   <rect x="738" y="80" width="334" height="470" rx="42" fill="#020617" fill-opacity="0.58" stroke="#F5D06F" stroke-opacity="0.22"/>
@@ -81,12 +82,12 @@ const roundedPortrait = await sharp(portrait)
   .png()
   .toBuffer();
 
-const logo = await sharp(await readFile(logoPath)).resize(72, 72).png().toBuffer();
+const logo = await sharp(await readFile(logoPath)).resize(76, 76).png().toBuffer();
 
 await sharp(Buffer.from(svg))
   .composite([
     { input: roundedPortrait, left: 738, top: 80 },
-    { input: logo, left: 996, top: 462 },
+    { input: logo, left: 976, top: 466 },
   ])
   .png({ compressionLevel: 9, adaptiveFiltering: true })
   .toFile(outputPath);
