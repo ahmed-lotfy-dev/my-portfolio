@@ -32,10 +32,20 @@ export function ProjectLinkTracker({
     });
   };
 
+  const isAlotfySubdomain = () => {
+    try {
+      const url = new URL(href);
+      return url.hostname.endsWith(".alotfy.site") && url.hostname !== "alotfy.site";
+    } catch {
+      return false;
+    }
+  };
+
   return (
     <Link
       href={href}
       target={target}
+      rel={isAlotfySubdomain() ? "nofollow" : undefined}
       className={className}
       onClick={handleClick}
     >
