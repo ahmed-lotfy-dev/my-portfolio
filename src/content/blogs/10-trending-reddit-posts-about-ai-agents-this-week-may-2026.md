@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 title: "🔥 Unpacking the Future of AI Agents: Insights from Reddit"
 date: 2026-05-08
 tags: ["ai-agents", "reddit", "trends", "community"]
