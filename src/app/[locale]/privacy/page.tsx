@@ -1,41 +1,58 @@
 import type { Metadata } from "next";
+import { setRequestLocale } from "next-intl/server";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy | Ahmed Lotfy",
-  description: "Privacy policy for Ahmed Lotfy's portfolio website. Learn how we collect, use, and protect your personal data. We use minimal analytics with PostHog and Cloudflare.",
-  alternates: {
-    canonical: "https://alotfy.site/en/privacy",
-    languages: {
-      en: "https://alotfy.site/en/privacy",
-      ar: "https://alotfy.site/ar/privacy",
-      "x-default": "https://alotfy.site/en/privacy",
-    },
-  },
-  openGraph: {
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const baseUrl = "https://alotfy.site";
+  const isArabic = locale === "ar";
+
+  return {
     title: "Privacy Policy | Ahmed Lotfy",
-    description: "Privacy policy for Ahmed Lotfy's portfolio website. Learn how we collect, use, and protect your personal data.",
-    url: "https://alotfy.site/en/privacy",
-    siteName: "Ahmed Lotfy Portfolio",
-    locale: "en_US",
-    type: "website",
-    images: [
-      {
-        url: "https://alotfy.site/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Ahmed Lotfy – Full-Stack Developer",
+    description: "Privacy policy for Ahmed Lotfy's portfolio website. Learn how we collect, use, and protect your personal data. We use minimal analytics with PostHog and Cloudflare.",
+    alternates: {
+      canonical: `${baseUrl}/${locale}/privacy`,
+      languages: {
+        en: `${baseUrl}/en/privacy`,
+        ar: `${baseUrl}/ar/privacy`,
+        "x-default": `${baseUrl}/en/privacy`,
       },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Privacy Policy | Ahmed Lotfy",
-    description: "Privacy policy for Ahmed Lotfy's portfolio website.",
-    images: ["https://alotfy.site/og-image.png"],
-  },
-};
+    },
+    openGraph: {
+      title: "Privacy Policy | Ahmed Lotfy",
+      description: "Privacy policy for Ahmed Lotfy's portfolio website. Learn how we collect, use, and protect your personal data.",
+      url: `${baseUrl}/${locale}/privacy`,
+      siteName: "Ahmed Lotfy Portfolio",
+      locale: isArabic ? "ar_EG" : "en_US",
+      type: "website",
+      images: [
+        {
+          url: `${baseUrl}/og-image.png`,
+          width: 1200,
+          height: 630,
+          alt: "Ahmed Lotfy – Full-Stack Developer",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Privacy Policy | Ahmed Lotfy",
+      description: "Privacy policy for Ahmed Lotfy's portfolio website.",
+      images: [`${baseUrl}/og-image.png`],
+    },
+  };
+}
 
-export default function PrivacyPage() {
+export default async function PrivacyPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  setRequestLocale(locale);
   return (
     <main className="container mx-auto px-4 pt-28 pb-20 max-w-3xl">
       <h1 className="text-4xl font-bold mb-6">Privacy Policy</h1>

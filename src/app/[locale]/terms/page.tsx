@@ -1,41 +1,58 @@
 import type { Metadata } from "next";
+import { setRequestLocale } from "next-intl/server";
 
-export const metadata: Metadata = {
-  title: "Terms of Service | Ahmed Lotfy",
-  description: "Terms of service for Ahmed Lotfy's portfolio website. By using this site, you agree to these terms governing content use, intellectual property, and limitations of liability.",
-  alternates: {
-    canonical: "https://alotfy.site/en/terms",
-    languages: {
-      en: "https://alotfy.site/en/terms",
-      ar: "https://alotfy.site/ar/terms",
-      "x-default": "https://alotfy.site/en/terms",
-    },
-  },
-  openGraph: {
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const baseUrl = "https://alotfy.site";
+  const isArabic = locale === "ar";
+
+  return {
     title: "Terms of Service | Ahmed Lotfy",
-    description: "Terms of service for Ahmed Lotfy's portfolio website. Content use, intellectual property, and liability information.",
-    url: "https://alotfy.site/en/terms",
-    siteName: "Ahmed Lotfy Portfolio",
-    locale: "en_US",
-    type: "website",
-    images: [
-      {
-        url: "https://alotfy.site/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Ahmed Lotfy – Full-Stack Developer",
+    description: "Terms of service for Ahmed Lotfy's portfolio website. By using this site, you agree to these terms governing content use, intellectual property, and limitations of liability.",
+    alternates: {
+      canonical: `${baseUrl}/${locale}/terms`,
+      languages: {
+        en: `${baseUrl}/en/terms`,
+        ar: `${baseUrl}/ar/terms`,
+        "x-default": `${baseUrl}/en/terms`,
       },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Terms of Service | Ahmed Lotfy",
-    description: "Terms of service for Ahmed Lotfy's portfolio website.",
-    images: ["https://alotfy.site/og-image.png"],
-  },
-};
+    },
+    openGraph: {
+      title: "Terms of Service | Ahmed Lotfy",
+      description: "Terms of service for Ahmed Lotfy's portfolio website. Content use, intellectual property, and liability information.",
+      url: `${baseUrl}/${locale}/terms`,
+      siteName: "Ahmed Lotfy Portfolio",
+      locale: isArabic ? "ar_EG" : "en_US",
+      type: "website",
+      images: [
+        {
+          url: `${baseUrl}/og-image.png`,
+          width: 1200,
+          height: 630,
+          alt: "Ahmed Lotfy – Full-Stack Developer",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Terms of Service | Ahmed Lotfy",
+      description: "Terms of service for Ahmed Lotfy's portfolio website.",
+      images: [`${baseUrl}/og-image.png`],
+    },
+  };
+}
 
-export default function TermsPage() {
+export default async function TermsPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  setRequestLocale(locale);
   return (
     <main className="container mx-auto px-4 pt-28 pb-20 max-w-3xl">
       <h1 className="text-4xl font-bold mb-6">Terms of Service</h1>
