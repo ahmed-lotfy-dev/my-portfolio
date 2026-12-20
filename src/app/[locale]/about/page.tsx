@@ -65,6 +65,7 @@ export default async function AboutPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: "about" });
 
   return (
     <main className="min-h-screen">
@@ -78,6 +79,10 @@ export default async function AboutPage({
       <div className="pt-24 md:pt-32">
         <BackButton href={`/${locale}`} label={locale === "ar" ? "العودة للرئيسية" : "Back to Home"} locale={locale} />
       </div>
+
+      <h1 className="mt-5 text-3xl font-semibold leading-[1.12] text-foreground sm:text-4xl md:text-5xl">
+        {t("heading")}
+      </h1>
 
       <About />
     </main>

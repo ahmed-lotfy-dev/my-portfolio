@@ -76,5 +76,161 @@
       "en": "Screenshots & demo video coming soon.",
       "ar": "لقطات الشاشة وفيديو العرض قريبًا."
     }
+  },
+  "the-drive-center": {
+    "problem": {
+      "en": "Specialized automotive service centers needed a modern booking and vehicle tracking platform to replace manual processes and paper records.",
+      "ar": "مراكز خدمة سيارات متخصصة بحاجة إلى منصة حديثة للحجز وتتبع المركبات تستبدل العمليات الورقية والسجلات اليدوية."
+    },
+    "role": {
+      "en": "Sole full-stack developer — architecture, backend, frontend, payments integration, deployment.",
+      "ar": "مطوّر Full-Stack منفرد — المعمارية، الخلفية، الواجهة الأمامية، تكامل المدفوعات، النشر."
+    },
+    "architecture": {
+      "en": "Next.js 16, TypeScript, PostgreSQL, Drizzle ORM, Better Auth, Cloudflare R2, WhatsApp API.",
+      "ar": "Next.js 16، TypeScript، PostgreSQL، Drizzle ORM، Better Auth، Cloudflare R2، WhatsApp API."
+    },
+    "decisions": {
+      "en": "Arabic-first design with RTL support; automated booking system with WhatsApp notifications; vehicle tracking linked to customer profiles; multi-channel notifications via WhatsApp and Email.",
+      "ar": "تصميم باللغة العربية أولاً مع دعم RTL؛ نظام حجز آلي مع إشعارات واتساب؛ تتبع مركبات مرتبط بملفات العملاء؛ إشعارات متعددة القنوات عبر واتساب وإيميل."
+    },
+    "results": {
+      "en": "40% reduction in administrative overhead measured through task tracking before and after launch.",
+      "ar": "تقليل الأعباء الإدارية بنسبة 40% تم قياسه عبر تتبع وقت المهام الإدارية قبل وبعد الإطلاق."
+    },
+    "screenshots": {
+      "en": "See project images above and in the gallery section.",
+      "ar": "انظر صور المشروع أعلاه وفي قسم المعرض."
+    }
+  },
+  "applicence-manager": {
+    "problem": {
+      "en": "Companies needed a secure way to manage software licenses across multiple applications with activation tracking and admin oversight.",
+      "ar": "الشركات بحاجة إلى طريقة آمنة لإدارة التراخيص البرمجية عبر تطبيقات متعددة مع تتبع التفعيلات وإشراف إداري."
+    },
+    "role": {
+      "en": "Sole full-stack developer — backend API, admin dashboard, license activation logic, deployment.",
+      "ar": "مطوّر Full-Stack منفرد — API خلفي، لوحة تحكم إدارية، منطق تفعيل التراخيص، النشر."
+    },
+    "architecture": {
+      "en": "React, TypeScript, Bun, Elysia, PostgreSQL, Docker.",
+      "ar": "React، TypeScript، Bun، Elysia، PostgreSQL، Docker."
+    },
+    "decisions": {
+      "en": "Elysia framework for fast, type-safe API endpoints; Bun runtime for reduced cold starts; PostgreSQL for relational license data; Docker for consistent deployment.",
+      "ar": "إطار عمل Elysia لنقاط نهاية API سريعة وآمنة من حيث الأنواع؛ وقت تشغيل Bun لتقليل زمن التشغيل البارد؛ PostgreSQL لبيانات التراخيص العلائقية؛ Docker للنشر المتسق."
+    },
+    "results": {
+      "en": "Secure multi-app license activation platform with admin dashboard for managing apps, licenses, activations, and status workflows.",
+      "ar": "منصة آمنة لتفعيل التراخيص عبر تطبيقات متعددة مع لوحة تحكم لإدارة التطبيقات والتراخيص وسجل التفعيلات."
+    },
+    "screenshots": {
+      "en": "See project images above and in the gallery section.",
+      "ar": "انظر صور المشروع أعلاه وفي قسم المعرض."
+    }
+  },
+  "task-hub-mcp-driven-project-management": {
+    "problem": {
+      "en": "Turning PRDs and user stories into actionable tasks manually is slow and inconsistent. A lightweight project manager with an MCP layer could automate task extraction.",
+      "ar": "تحويل الـ PRD وقصص المستخدم إلى مهام قابلة للتنفيذ يدويًا بطيء وغير منتظم. مدير مشاريع خفيف مع طبقة MCP يمكن أن يؤتمت استخراج المهام."
+    },
+    "role": {
+      "en": "Sole developer — full architecture, MCP server integration, task workflow design, deployment.",
+      "ar": "مطوّر منفرد — المعمارية الكاملة، تكامل خادم MCP، تصميم سير عمل المهام، النشر."
+    },
+    "architecture": {
+      "en": "Next.js, MCP server layer, PostgreSQL, Drizzle ORM.",
+      "ar": "Next.js، طبقة خادم MCP، PostgreSQL، Drizzle ORM."
+    },
+    "decisions": {
+      "en": "MCP server layer that parses PRDs and user stories into structured, actionable tasks; minimalist UI focused on speed; no unnecessary features.",
+      "ar": "طبقة خادم MCP تقوم بتحليل الـ PRD وقصص المستخدم إلى مهام منظمة وقابلة للتنفيذ؛ واجهة مستخدم بسيطة تركز على السرعة؛ لا ميزات غير ضرورية."
+    },
+    "results": {
+      "en": "Minimalist project manager with an MCP server layer that turns PRDs and user stories into actionable tasks.",
+      "ar": "مدير مشاريع بسيط مع طبقة MCP تحول الـ PRD والقصص إلى مهام قابلة للتنفيذ."
+    },
+    "screenshots": {
+      "en": "See project images above and in the gallery section.",
+      "ar": "انظر صور المشروع أعلاه وفي قسم المعرض."
+    }
+  },
+  "book-app": {
+    "problem": {
+      "en": "Book discovery needed a modern interface with real-time data from Google Books and NYT APIs, plus fast caching for high-traffic lookups.",
+      "ar": "اكتب الكتب بحاجة إلى واجهة حديثة مع بيانات مباشرة من واجهات Google Books و NYT، بالإضافة إلى تخزين مؤقت سريع للعمليات المتكررة."
+    },
+    "role": {
+      "en": "Full-stack developer — frontend, API integration, Redis caching layer, database design, deployment.",
+      "ar": "مطوّر Full-Stack — الواجهة الأمامية، تكامل واجهات API، طبقة تخزين مؤقت Redis، تصميم قاعدة البيانات، النشر."
+    },
+    "architecture": {
+      "en": "React, TypeScript, Node.js, PostgreSQL, Drizzle ORM, Redis.",
+      "ar": "React، TypeScript، Node.js، PostgreSQL، Drizzle ORM، Redis."
+    },
+    "decisions": {
+      "en": "Google Books and NYT API integration for real-time book data; Redis caching layer for high-performance lookups; type-safe Drizzle/PostgreSQL backend.",
+      "ar": "تكامل واجهات Google Books و NYT للبيانات المباشرة للكتب؛ طبقة تخزين مؤقت Redis للعمليات السريعة؛ خلفية آمنة من حيث الأنواع بـ Drizzle و PostgreSQL."
+    },
+    "results": {
+      "en": "Full-stack bookstore with real-time Google Books and NYT data, Redis caching, and type-safe Drizzle/PostgreSQL backend.",
+      "ar": "متجر كتب حديث مع بيانات مباشرة من Google Books و NYT، تخزين مؤقت بـ Redis، وخلفية آمنة بـ Drizzle و PostgreSQL."
+    },
+    "screenshots": {
+      "en": "See project images above and in the gallery section.",
+      "ar": "انظر صور المشروع أعلاه وفي قسم المعرض."
+    }
+  },
+  "pos-system": {
+    "problem": {
+      "en": "Retail and restaurant businesses needed a modern Point of Sale system with real-time inventory and role-based access control.",
+      "ar": "أعمال التجزئة والمطاعم بحاجة إلى نظام نقاط بيع حديث مع إدارة مخزون فورية وتحكم في الصلاحيات dựa على الأدوار."
+    },
+    "role": {
+      "en": "Full-stack developer — backend API, frontend UI, inventory management, authentication, deployment.",
+      "ar": "مطوّر Full-Stack — API خلفي، واجهة مستخدم أمامية، إدارة المخزون، المصادقة، النشر."
+    },
+    "architecture": {
+      "en": "React, NestJS, Prisma, PostgreSQL, Docker.",
+      "ar": "React، NestJS، Prisma، PostgreSQL، Docker."
+    },
+    "decisions": {
+      "en": "NestJS for structured backend APIs; Prisma for type-safe database access; PostgreSQL for relational data; Docker for containerized deployment.",
+      "ar": "NestJS لـ APIs خلفية منظمة؛ Prisma للوصول الآمن من حيث الأنواع إلى قاعدة البيانات؛ PostgreSQL للبيانات العلائقية؛ Docker للنشر ضمن حاويات."
+    },
+    "results": {
+      "en": "Full-stack Point of Sale system with real-time inventory management, role-based access control, and responsive UI designed for speed and reliability.",
+      "ar": "نظام نقاط بيع متكامل مع إدارة مخزون فورية، تحكم في الصلاحيات بناءً على الأدوار، وواجهة سريعة وموثوقة."
+    },
+    "screenshots": {
+      "en": "See project images above and in the gallery section.",
+      "ar": "انظر صور المشروع أعلاه وفي قسم المعرض."
+    }
+  },
+  "egx-app": {
+    "problem": {
+      "en": "Egyptian Exchange investors needed an Arabic-first mobile app with real-time market data, charts, technical indicators, and AI-powered research.",
+      "ar": "مستثمرو البورصة المصرية بحاجة إلى تطبيق جوال باللغة العربية أولاً مع بيانات سوق مباشرة، رسوم بيانية، مؤشرات تقنية، ومساعد بحث ذكي."
+    },
+    "role": {
+      "en": "Sole developer — mobile app, ingestion worker, Bun/Hono API, AI research assistant, deployment.",
+      "ar": "مطوّر منفرد — تطبيق جوال، عامل استجلاب البيانات، API بـ Bun/Hono، مساعد بحث ذكي، النشر."
+    },
+    "architecture": {
+      "en": "Expo 58, React Native, TypeScript, Bun, Hono, Drizzle ORM, PostgreSQL, NVIDIA NIM, Gemini.",
+      "ar": "Expo 58، React Native، TypeScript، Bun، Hono، Drizzle ORM، PostgreSQL، NVIDIA NIM، Gemini."
+    },
+    "decisions": {
+      "en": "Server-first architecture with ingestion worker polling TradingView, Yahoo Finance, and RSS into PostgreSQL; Bun+Hono API reads from DB; Expo 58 mobile app consumes typed API via openapi-fetch; AI research assistant with NVIDIA NIM and Gemini fallback.",
+      "ar": "معمارية Server-first مع عامل استجلاب يستعلم TradingView، Yahoo Finance، وRSS إلى PostgreSQL؛ API بـ Bun+Hono يقرأ من قاعدة البيانات؛ تطبيق Expo 58 يستهلك API مكتوب الأنواع عبر openapi-fetch؛ مساعد بحث ذكي بـ NVIDIA NIM مع fallback لـ Gemini."
+    },
+    "results": {
+      "en": "Arabic-first mobile app for the Egyptian Exchange with 296 instruments, charts, technical indicators, fundamentals, bilingual news, watchlist, price alerts, and AI research assistant.",
+      "ar": "تطبيق جوال باللغة العربية أولاً للبورصة المصرية مع 296 أداة، رسوم بيانية، مؤشرات تقنية، أساسيات، أخبار ثنائية اللغة، قائمة متابعة، تنبيهات سعرية، ومساعد بحث ذكي."
+    },
+    "screenshots": {
+      "en": "See project images above and in the gallery section.",
+      "ar": "انظر صور المشروع أعلاه وفي قسم المعرض."
+    }
   }
 }

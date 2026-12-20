@@ -504,12 +504,12 @@
   },
   "metadata": {
     "home": {
-      "title": "Ahmed Lotfy — Full-Stack Developer (React, Next.js, Node.js)",
+      "title": "Ahmed Lotfy — Full-Stack Developer (React & Next.js)",
       "description": "Full-Stack Developer building production web & mobile apps with React, Next.js, TypeScript & Node.js. Open to remote roles."
     },
     "blogs": {
-      "title": "Blog & Articles | Ahmed Lotfy",
-      "description": "Technical articles on full-stack development, AI agents, DevOps, and software architecture."
+      "title": "Blog & Technical Articles | Ahmed Lotfy",
+      "description": "Technical articles on full-stack development, AI agents, DevOps, and software engineering. Written by Ahmed Lotfy."
     },
     "certificates": {
       "title": "Professional Certifications | Ahmed Lotfy",
@@ -521,7 +521,7 @@
     },
     "contact": {
       "title": "Contact | Hire Full-Stack Developer Ahmed Lotfy",
-      "description": "Open to freelance, contract & full-time remote roles. Let's build something great together."
+      "description": "Open to freelance, contract & full-time remote roles as a Full Stack Developer (React/Next.js/Node.js). Based in Cairo, GMT+2."
     }
   },
   "blog": {

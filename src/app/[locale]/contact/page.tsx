@@ -65,6 +65,7 @@ export default async function ContactPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: "contact" });
 
   return (
     <main className="min-h-screen">
@@ -78,6 +79,11 @@ export default async function ContactPage({
       <div className="pt-24 md:pt-32">
         <BackButton href={`/${locale}`} label={locale === "ar" ? "العودة للرئيسية" : "Back to Home"} locale={locale} />
       </div>
+
+      <h1 className="mt-5 text-4xl font-semibold leading-[1.05] text-foreground sm:text-5xl">
+        {t("heading_part1")}
+        <span className="block text-primary">{t("heading_part2")}</span>
+      </h1>
 
       <Contact />
     </main>

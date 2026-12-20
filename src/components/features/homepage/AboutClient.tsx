@@ -53,7 +53,7 @@ export default function AboutClient({ myImage, isRTL }: Props) {
 
         <div className="lg:col-span-7">
           <p className="eyebrow">{t("title")}</p>
-          <h1
+          <h2
             className="mt-5 text-3xl font-semibold leading-[1.12] text-foreground sm:text-4xl md:text-5xl"
             dangerouslySetInnerHTML={{ __html: t("heading") }}
           />

@@ -71,10 +71,10 @@ export default function Contact() {
       <div className="mx-auto max-w-6xl">
         <div className="max-w-2xl">
           <p className="eyebrow">{t("getInTouch")}</p>
-          <h1 className="mt-5 text-4xl font-semibold leading-[1.05] text-foreground sm:text-5xl">
+          <h2 className="mt-5 text-4xl font-semibold leading-[1.05] text-foreground sm:text-5xl">
             {t("heading_part1")}
             <span className="block text-primary">{t("heading_part2")}</span>
-          </h1>
+          </h2>
           <p className="mt-6 text-base leading-relaxed text-muted-foreground">
             {t("availability")}
           </p>
